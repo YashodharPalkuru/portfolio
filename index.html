@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yashodhar Palkuru · Agentic software engineer</title>
+    <meta name="claude:search" content="A personal site and blog for an engineering lead who builds with AI agents: an animated agent-session log, impact numbers, an API-platform story, a case study, a team-enablement section, side projects with a live component preview, experience timeline, writing and contact links. Minimal black-and-white style with a grotesk display face and one red accent, dark and light themes. Also called a personal branding site or developer portfolio." />
+    <meta name="description" content="Lead software engineer in Hyderabad who ships software with AI agents. Agentic engineering, design systems and enterprise AI on AWS." />
+    <meta property="og:title" content="Yashodhar Palkuru · Agentic software engineer" />
+    <meta property="og:description" content="I ship software with AI agents: agentic engineering, design systems and enterprise AI on AWS." />
+    <meta property="og:type" content="profile" />
+    <meta name="color-scheme" content="dark light" />
+    <!-- Pre-paint theme, same key and values as Monodot's useTheme ('monodot-theme': light | dark | system).
+         Monodot's own themeScript defaults to dark when nothing is saved; this site follows the OS instead.
+         Inlined because importing themeScript pulls in React (not usable from vite.config). -->
+    <script>
+      document.documentElement.classList.add('js'); // the hero log hides its lines only when JS can show them
+      try {
+        var t = localStorage.getItem('monodot-theme');
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="md-root">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

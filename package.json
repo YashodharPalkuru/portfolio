@@ -1,0 +1,24 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-monodot": "node ../design-studio/packages/react/scripts/copy-tokens.mjs",
+    "predev": "npm run prepare-monodot",
+    "prebuild": "npm run prepare-monodot",
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/add-docs.mjs",
+    "preview": "vite preview",
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@studio/monodot-react": "file:../design-studio/packages/react",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "marked": "^18.4.1",
+    "vite": "^7.0.0"
+  }
+}
