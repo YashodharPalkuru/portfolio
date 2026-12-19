@@ -105,6 +105,7 @@ h2.md-text-label, h3.md-text-label, h4.md-text-label { font-weight: var(--type-l
 /* v4 (2026-12-19): plain layout. */
 .pf-h1 { max-width: 22ch; }
 .pf-photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-lg); display: block; }
+@media (max-width: 904.98px) { .pf-photo { max-width: 200px; } }
 .pf-project-in { max-width: 64ch; }
 .pf-skills { margin: 0; display: flex; flex-direction: column; gap: var(--space-4); max-width: 64ch; }
 .pf-skills dt { font-weight: var(--type-heading-font-weight); }

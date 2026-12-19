@@ -12,7 +12,7 @@ export const person = {
   headline: 'I build enterprise API platforms, and I teach teams to build with AI agents.',
   intro: 'I have spent 11 years on enterprise software: recruiting products for large employers, a hospital system as the second hire at a startup, and now an API platform for a workforce product. My team of 6 engineers builds with AI agents, and I review what the agents write.',
   // Set to a file in public/ (e.g. 'photo.jpg') to show a portrait in the hero.
-  photo: '',
+  photo: 'photo.jpg',
 };
 
 export const links = [
