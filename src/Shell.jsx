@@ -16,10 +16,10 @@ export function useHref() {
 }
 
 const NAV = [
-  { path: '#impact', label: 'Impact' },
-  { path: '#teams', label: 'Teams' },
-  { path: '#built', label: 'Built' },
-  { path: 'blog/', label: 'Writing', page: 'blog' },
+  { path: '#impact', label: 'Work' },
+  { path: '#teams', label: 'Team' },
+  { path: '#built', label: 'Projects' },
+  { path: 'blog/', label: 'Writing', page: 'blog', needsPosts: true },
   { path: '#contact', label: 'Contact' },
 ];
 
@@ -49,7 +49,7 @@ export function Shell({ children }) {
       <SiteHeader
         label="Sections"
         brand={<a href={onHome ? '#top' : href('')} className="pf-mark" aria-label={`${person.initials}, ${person.name}, home`}><span aria-hidden="true">{person.initials}</span></a>}
-        links={NAV.map((n) => ({
+        links={NAV.filter((n) => !n.needsPosts || feed || page !== 'home').map((n) => ({
           label: n.label,
           href: n.path.startsWith('#') ? (onHome ? n.path : href(n.path)) : href(n.path),
           current: n.page && page.startsWith(n.page),
@@ -61,7 +61,7 @@ export function Shell({ children }) {
         <Container>
           <Divider />
           <Stack direction="row" justify="space-between" wrap gap={3}>
-            <Text variant="caption" tone="secondary">© 2026 {person.name}<span className="pf-sep" aria-hidden="true"> · </span><span className="pf-nowrap pf-built">Built with Monodot</span></Text>
+            <Text variant="caption" tone="secondary">© 2026 {person.name}<span className="pf-sep" aria-hidden="true">. </span><span className="pf-nowrap pf-built">Built with Monodot</span></Text>
             <Stack direction="row" gap={4} wrap>
               {feed && <a className="pf-foot-a" href={href('rss.xml')}>RSS</a>}
               <Text variant="caption" tone="secondary">{person.location}</Text>

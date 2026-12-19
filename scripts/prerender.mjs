@@ -85,13 +85,13 @@ function page({ out, depth, props, title, description, url, type = 'website', js
   writeFileSync(join(dist, out), doc);
 }
 
-const person = { '@type': 'Person', name: site.author, url: `${site.siteUrl}/`, sameAs: site.sameAs, jobTitle: 'Agentic engineering lead', address: { '@type': 'PostalAddress', addressLocality: 'Hyderabad', addressCountry: 'IN' } };
+const person = { '@type': 'Person', name: site.author, url: `${site.siteUrl}/`, sameAs: site.sameAs, jobTitle: 'Engineering lead', address: { '@type': 'PostalAddress', addressLocality: 'Hyderabad', addressCountry: 'IN' } };
 
-page({ out: 'index.html', depth: 0, props: { page: 'home', data: { posts: summary } }, title: `${site.title} · Agentic engineering`,
+page({ out: 'index.html', depth: 0, props: { page: 'home', data: { posts: summary } }, title: site.title,
   description: site.description, url: `${site.siteUrl}/`, type: 'profile', jsonLd: { '@context': 'https://schema.org', ...person } });
 
 page({ out: 'blog/index.html', depth: 1, props: { page: 'blog', data: { posts: summary } }, title: `Writing · ${site.title}`,
-  description: 'Notes on agentic engineering: specs, gates, review and taking teams agentic.', url: `${site.siteUrl}/blog/`,
+  description: 'Notes on building software with AI agents, and on leading a team that does.', url: `${site.siteUrl}/blog/`,
   jsonLd: { '@context': 'https://schema.org', '@type': 'Blog', name: `${site.title}: writing`, url: `${site.siteUrl}/blog/`, author: person } });
 
 for (const p of posts) {
