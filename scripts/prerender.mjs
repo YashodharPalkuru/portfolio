@@ -85,7 +85,7 @@ function page({ out, depth, props, title, description, url, type = 'website', js
   writeFileSync(join(dist, out), doc);
 }
 
-const person = { '@type': 'Person', name: site.author, url: `${site.siteUrl}/`, sameAs: site.sameAs, jobTitle: 'Agentic engineering lead', address: { '@type': 'PostalAddress', addressLocality: 'Hyderabad', addressCountry: 'IN' } };
+const person = { '@type': 'Person', name: site.author, url: `${site.siteUrl}/`, sameAs: site.sameAs, jobTitle: 'Engineering lead', address: { '@type': 'PostalAddress', addressLocality: 'Hyderabad', addressCountry: 'IN' } };
 
 page({ out: 'index.html', depth: 0, props: { page: 'home', data: { posts: summary } }, title: `${site.title} · Agentic engineering`,
   description: site.description, url: `${site.siteUrl}/`, type: 'profile', jsonLd: { '@context': 'https://schema.org', ...person } });

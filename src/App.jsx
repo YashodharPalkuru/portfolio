@@ -192,7 +192,7 @@ export default function App({ posts = [] }) {
             </Grid>
             <Grid className="pf-stats">
               {stats.map((s) => (
-                <Col key={s.label} span={2} sm={4} md={3}>
+                <Col key={s.label} span={2} sm={4} md={12 / stats.length}>
                   <div className="pf-stat">
                     <span className="pf-stat-v">{s.value}</span>
                     <Text variant="body-s" tone="secondary">{s.label}</Text>
@@ -227,7 +227,7 @@ export default function App({ posts = [] }) {
                 <Col span={4} sm={8} md={5}>
                   <Stack gap={3}>
                     <Text variant="label" tone="secondary">{sow.tag}</Text>
-                    <span className="pf-case-big" aria-hidden="true">3 days</span>
+                    <span className="pf-case-big" aria-hidden="true">1 week</span>
                     <Text variant="headline-m" as="h2" id="sow-h">{sow.title}</Text>
                     <Text tone="secondary" className="pf-prose">{sow.lede}</Text>
                   </Stack>
@@ -335,6 +335,7 @@ export default function App({ posts = [] }) {
           </Grid>
         </Section>
 
+        {posts.length > 0 && (
         <Section id="writing" label="Writing" title="What I write about">
           <Grid>
             {pillars.map((p) => (
@@ -346,12 +347,11 @@ export default function App({ posts = [] }) {
               </Col>
             ))}
           </Grid>
-          {posts.length > 0
-            ? <Stack gap={4} className="pf-soon"><PostList posts={posts.slice(0, 3)} /><Link href={href('blog/')} external={false}>All writing</Link></Stack>
-            : <Text variant="body-s" tone="secondary" className="pf-soon">First posts coming soon. Follow on LinkedIn to read them.</Text>}
+          <Stack gap={4} className="pf-soon"><PostList posts={posts.slice(0, 3)} /><Link href={href('blog/')} external={false}>All writing</Link></Stack>
         </Section>
+        )}
 
-        <Section id="contact" label="Contact" title="Taking your team agentic? Let’s talk.">
+        <Section id="contact" label="Contact" title="Want your team building with AI agents? Let’s talk.">
           <Grid>
             <Col span={4} sm={8} md={6}>
               <Text className="pf-prose">The fastest way to reach me is a LinkedIn message.</Text>
