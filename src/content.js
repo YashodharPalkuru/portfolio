@@ -9,7 +9,7 @@ export const person = {
   name: 'Yashodhar Palkuru',
   initials: 'YP',
   photo: 'photo.jpg',
-  eyebrow: 'Agentic engineering · Hyderabad, India',
+  eyebrow: 'AI-assisted engineering · Hyderabad, India',
   location: 'Hyderabad, India',
   headline: 'I make engineering teams agentic.',
   intro: '11+ years building enterprise platforms. I built a vendor-agnostic API platform that works across enterprise systems, take features from spec to tested code in days with AI agents, and mentor teams to work the same way.',
@@ -33,21 +33,20 @@ export const runLog = [
 ];
 
 export const stats = [
-  { value: '1 API', label: 'For every vendor system a client runs: a vendor-agnostic platform I built' },
-  { value: '3 days', label: '~30 integration APIs researched, mapped, built and tested with agents' },
-  { value: '6', label: 'Engineers I moved from standard development to agentic workflows' },
+  { value: '1 week', label: '~30 integration APIs researched, mapped, built and tested with agents' },
+  { value: '6', label: 'Engineers I moved from standard development to working with AI agents' },
   { value: '#1', label: 'ADP India Hackathon, top 10 worldwide' },
 ];
 
 export const platform = {
   tag: 'Day job · AWS',
-  title: 'One API, whichever vendor system a client runs',
-  lede: 'Clients run different vendor management systems. I built an API platform for our workforce product that works across them, so the product integrates once and serves them all.',
+  title: 'An API platform for everything a client manager does',
+  lede: 'In contingent workforce hiring, a client manager works with suppliers, candidates and workers. I build the API platform that covers that manager\u2019s work. Clients and partners can use it from their own apps, including a chat app we built on top. It works the same whichever vendor management system the client runs.',
   steps: [
-    { k: 'Built', t: 'The product’s API', d: 'Serverless on API Gateway, Lambda and DynamoDB, with per-client keys and usage plans.' },
-    { k: 'Vendor-agnostic', t: 'One API, many systems', d: 'Different vendor management systems behind one contract. Adding a vendor does not change the product.', signal: true },
-    { k: 'Integrated', t: 'Enterprise workflows', d: 'Approvals from third-party enterprise systems, handled inside a chat app.' },
-    { k: 'Next', t: 'More products', d: 'Extending the same platform to more of the company’s products. Early days.', next: true },
+    { k: 'Built', t: 'Every approval in one place', d: 'Timesheets, expenses, new jobs, new hires and project contracts: whatever the manager has to approve.', signal: true },
+    { k: 'Built', t: 'Hiring', d: 'Create a job, send it to suppliers, review their candidates and turn the chosen one into an employment.' },
+    { k: 'Built', t: 'Project contracts', d: 'Give a project to a company instead of hiring people: send it to suppliers, compare their quotes and approve one.' },
+    { k: 'Next', t: 'Interviews and onboarding', d: 'Interview management is in progress now. Worker onboarding comes after that.', next: true },
   ],
   stack: ['AWS Lambda', 'API Gateway', 'DynamoDB', 'Java', 'API design', 'Vendor-agnostic integration'],
 };
@@ -67,7 +66,7 @@ export const sow = {
 
 export const shift = {
   title: 'I go first, then I mentor the team through it.',
-  lede: 'AI tools change every week. The 6 engineers on my team moved from standard development to agentic workflows because I tested each practice on real features first, kept what worked, and mentored them through it.',
+  lede: 'AI tools change every week. The 6 engineers on my team moved from standard development to working with AI agents because I tested each practice on real features first, kept what worked, and mentored them through it.',
   steps: [
     { t: 'Learn', b: 'Try each new tool on real work, not demos, and keep only what holds up.' },
     { t: 'Codify', b: 'Turn what works into shared practice: specs, prompts, review checklists, gates.' },

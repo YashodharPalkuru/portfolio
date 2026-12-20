@@ -19,7 +19,7 @@ const NAV = [
   { path: '#impact', label: 'Impact' },
   { path: '#teams', label: 'Teams' },
   { path: '#built', label: 'Built' },
-  { path: 'blog/', label: 'Writing', page: 'blog' },
+  { path: 'blog/', label: 'Writing', page: 'blog', needsPosts: true },
   { path: '#contact', label: 'Contact' },
 ];
 
@@ -49,7 +49,7 @@ export function Shell({ children }) {
       <SiteHeader
         label="Sections"
         brand={<a href={onHome ? '#top' : href('')} className="pf-mark" aria-label={`${person.initials}, ${person.name}, home`}><span aria-hidden="true">{person.initials}</span></a>}
-        links={NAV.map((n) => ({
+        links={NAV.filter((n) => !n.needsPosts || feed || page !== 'home').map((n) => ({
           label: n.label,
           href: n.path.startsWith('#') ? (onHome ? n.path : href(n.path)) : href(n.path),
           current: n.page && page.startsWith(n.page),
