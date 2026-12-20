@@ -33,8 +33,8 @@ export function BlogIndex({ posts }) {
         <Container>
           <Stack gap={3} className="pf-section-head">
             <Text variant="label" tone="secondary">Writing</Text>
-            <Text variant="headline-l" as="h1" id="blog-h">Writing</Text>
-            <Text tone="secondary" className="pf-prose">Notes on building software with AI agents, and on leading a team that does.</Text>
+            <Text variant="headline-l" as="h1" id="blog-h">Notes on agentic engineering</Text>
+            <Text tone="secondary" className="pf-prose">How I take features and teams from spec to production with AI agents. Videos come with a written version.</Text>
           </Stack>
           {posts.length ? <PostList posts={posts} /> : <Text tone="secondary">First posts coming soon.</Text>}
         </Container>
